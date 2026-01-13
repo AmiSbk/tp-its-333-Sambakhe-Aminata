@@ -1,0 +1,21 @@
+<!doctype html>
+<html>
+<head><meta charset="utf-8"><title>Liste étudiants</title></head>
+<body>
+  <h2>Liste des étudiants</h2>
+
+  <p><a href="/etudiants/add">+ Ajouter</a></p>
+
+  <table border="1" cellpadding="6">
+    <tr><th>ID</th><th>Nom</th><th>Adresse</th><th>Pincode</th></tr>
+    {% for e in etudiants %}
+    <tr>
+      <td>{{ e.id }}</td>
+      <td>{{ e.nom }}</td>
+      <td>{{ e.addr }}</td>
+      <td>{{ e.pin }}</td>
+    </tr>
+    {% endfor %}
+  </table>
+</body>
+</html>
